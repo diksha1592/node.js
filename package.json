@@ -1,0 +1,21 @@
+{
+  "name": "rollcall-pulse",
+  "version": "1.0.0",
+  "description": "An attractive and innovative static Node.js student attendance studio with Speed Roll-Call, Seat Map, and Attendance Radar",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": [
+    "nodejs",
+    "static-site",
+    "student-attendance",
+    "education",
+    "dashboard"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
