@@ -74,8 +74,8 @@ const server = http.createServer((req, res) => {
   });
 });
 
-server.listen(PORT, HOST, () => {
-  console.log(`\n  RollCall Pulse static attendance server running at http://${HOST}:${PORT}\n`);
+server.listen(PORT, () => {
+  console.log(`\n  RollCall Pulse static attendance server running at http://${localhost}:${PORT}\n`);
 });
 
 process.on('SIGINT', () => {
